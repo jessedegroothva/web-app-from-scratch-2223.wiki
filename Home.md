@@ -150,21 +150,20 @@ Met deze code heb ik voor elkaar gekregen om de afbeeldingen goed te laden (zond
 
 Dit zijn een aantal bronnen waar ik mijn code heb geleerd/ inspiratie heb gekregen en toegepast:
 
-
-**for loop:**
+**populateList() functie:**
 [How to Populate HTML with JavaScript](https://www.tutorialrepublic.com/faq/how-to-populate-html-with-javascript.php)
 [Manipulating HTML with JavaScript](https://www.digitalocean.com/community/tutorials/how-to-manipulate-the-dom-beginners)
 
-**Click event listener:**
+**for loop:**
 [JavaScript for Loop](https://www.w3schools.com/js/js_loop_for.asp)
 [A Beginner’s Guide to JavaScript’s “for” Loops](https://www.freecodecamp.org/news/a-beginners-guide-to-javascripts-for-loops/)
 
-**HTML-elementen aanmaken in JavaScript:**
+
+**Click event listener:**
 [JavaScript Click Event](https://www.w3schools.com/jsref/event_onclick.asp)
 [How to Add a Click Event in JavaScript](https://www.digitalocean.com/community/tutorials/how-to-add-click-event-listeners-in-javascript)
 
-
-**Creating and Modifying HTML Elements with JavaScript:** (https://www.digitalocean.com/community/tutorials/how-to-create-and-modify-html-elements-with-javascript)
+**HTML-elementen aanmaken in JavaScript:**
 [Creating HTML Elements with JavaScript](https://htmldog.com/guides/javascript/advanced/creatingelements/)
 
 **Het toevoegen van event listeners:**
